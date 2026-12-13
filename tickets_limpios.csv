@@ -1,0 +1,234 @@
+ticket_id,fecha,canal,categoria,agente,minutos_resolucion,satisfaccion,atipico
+1035,2026-11-09,Chat,Consulta,Agente_06,11.0,5.0,False
+1024,2026-09-03,Correo,Soporte tecnico,Agente_05,46.0,1.0,False
+1119,2026-11-21,Chat,Facturacion,Agente_05,13.0,4.0,False
+1161,2026-10-27,Chat,Facturacion,Agente_02,16.0,4.0,False
+1103,2026-10-19,Correo,Facturacion,Agente_02,44.0,1.0,False
+1149,2026-10-30,Chat,Facturacion,Agente_06,12.0,4.0,False
+1089,2026-11-26,Telefono,Facturacion,Agente_02,18.0,4.0,False
+1176,2026-10-13,Chat,Facturacion,Agente_06,13.0,5.0,False
+1094,2026-11-30,Correo,Soporte tecnico,Agente_06,49.0,,False
+1210,2026-11-16,Correo,Facturacion,Agente_03,52.0,2.0,False
+1036,2026-10-26,Correo,Facturacion,Agente_05,391.0,3.0,True
+1138,2026-09-02,Telefono,Soporte tecnico,Agente_06,32.0,2.0,False
+1223,2026-09-13,Telefono,Consulta,Agente_03,15.0,3.0,False
+1060,2026-10-05,Chat,Facturacion,Agente_01,15.0,4.0,False
+1057,2026-11-09,Chat,Consulta,Agente_06,7.0,4.0,False
+1166,2026-10-01,Telefono,Consulta,Agente_04,4.0,5.0,False
+1237,2026-10-18,Chat,Consulta,Agente_05,8.0,5.0,False
+1216,2026-11-17,Chat,Soporte tecnico,Agente_06,15.0,,False
+1070,2026-09-08,Telefono,Soporte tecnico,Agente_02,252.0,2.0,True
+1013,2026-09-24,Chat,Facturacion,Agente_06,17.0,3.0,False
+1232,2026-11-12,Telefono,Consulta,Agente_05,15.0,4.0,False
+1121,2026-11-16,Telefono,Consulta,Agente_06,7.0,5.0,False
+1098,2026-09-08,Chat,Soporte tecnico,Agente_02,18.0,4.0,False
+1172,2026-11-24,Telefono,Soporte tecnico,Agente_06,35.0,3.0,False
+1133,2026-09-04,Chat,Consulta,Agente_03,9.0,5.0,False
+1189,2026-11-23,Chat,Consulta,Agente_06,10.0,5.0,False
+1231,2026-11-15,Telefono,Consulta,Agente_01,22.0,3.0,False
+1201,2026-09-30,Correo,Soporte tecnico,Agente_05,51.0,1.0,False
+1142,2026-10-15,Correo,Soporte tecnico,Agente_05,63.0,,False
+1184,2026-09-04,Chat,Soporte tecnico,Agente_04,22.0,4.0,False
+1146,2026-11-23,Telefono,Consulta,Agente_01,16.0,4.0,False
+1218,2026-10-07,Telefono,Soporte tecnico,Agente_04,28.0,2.0,False
+1088,2026-11-16,Correo,Consulta,Agente_02,16.0,4.0,False
+1095,2026-11-28,Chat,Soporte tecnico,Agente_06,24.0,,False
+1050,2026-10-20,Chat,Soporte tecnico,Agente_02,17.0,5.0,False
+1021,2026-10-09,Telefono,Facturacion,Agente_03,23.0,4.0,False
+1169,2026-10-01,Telefono,Facturacion,Agente_01,24.0,4.0,False
+1054,2026-11-26,Telefono,Soporte tecnico,Agente_02,28.0,3.0,False
+1080,2026-10-15,Telefono,Soporte tecnico,Agente_04,35.0,2.0,False
+1200,2026-11-05,Chat,Facturacion,Agente_02,16.0,3.0,False
+1145,2026-10-28,Chat,Facturacion,Agente_05,19.0,5.0,False
+1048,2026-09-15,Correo,Soporte tecnico,Agente_04,57.0,1.0,False
+1109,2026-10-06,Correo,Soporte tecnico,Agente_03,53.0,1.0,False
+1213,2026-11-17,Telefono,Consulta,Agente_05,12.0,5.0,False
+1126,2026-09-16,Chat,Consulta,Agente_05,9.0,3.0,False
+1069,2026-11-09,Telefono,Facturacion,Agente_05,23.0,4.0,False
+1038,2026-09-09,Chat,Consulta,Agente_02,6.0,5.0,False
+1182,2026-11-20,Chat,Soporte tecnico,Agente_02,18.0,4.0,False
+1140,2026-11-06,Telefono,Consulta,Agente_06,17.0,3.0,False
+1185,2026-10-27,Telefono,Soporte tecnico,Agente_02,37.0,2.0,False
+1127,2026-09-11,Correo,Consulta,Agente_05,23.0,3.0,False
+1087,2026-11-02,Telefono,Consulta,Agente_06,16.0,4.0,False
+1239,2026-09-24,Telefono,Facturacion,Agente_01,25.0,2.0,False
+1099,2026-09-06,Telefono,Facturacion,Agente_04,32.0,3.0,False
+1116,2026-10-17,Chat,Facturacion,Agente_04,17.0,3.0,False
+1022,2026-11-07,Correo,Consulta,Agente_06,21.0,3.0,False
+1009,2026-11-14,Chat,Soporte tecnico,Agente_02,18.0,4.0,False
+1206,2026-10-25,Correo,Consulta,Agente_01,28.0,3.0,False
+1148,2026-10-10,Telefono,Facturacion,Agente_06,21.0,3.0,False
+1151,2026-10-28,Telefono,Soporte tecnico,Agente_06,32.0,3.0,False
+1226,2026-11-04,Correo,Consulta,Agente_01,20.0,2.0,False
+1076,2026-11-01,Chat,Soporte tecnico,Agente_05,20.0,4.0,False
+1181,2026-10-06,Chat,Facturacion,Agente_03,18.0,4.0,False
+1158,2026-09-14,Telefono,Facturacion,Agente_04,301.0,3.0,True
+1135,2026-09-06,Correo,Facturacion,Agente_02,52.0,2.0,False
+1164,2026-09-07,Correo,Soporte tecnico,Agente_04,43.0,1.0,False
+1236,2026-10-30,Chat,Soporte tecnico,Agente_01,18.0,4.0,False
+1144,2026-09-16,Telefono,Consulta,Agente_04,10.0,5.0,False
+1179,2026-11-05,Chat,Facturacion,Agente_02,12.0,4.0,False
+1156,2026-11-14,Chat,Soporte tecnico,Agente_03,23.0,4.0,False
+1180,2026-10-11,Telefono,Facturacion,Agente_03,22.0,4.0,False
+1096,2026-10-29,Chat,Consulta,Agente_01,6.0,5.0,False
+1046,2026-10-09,Chat,Facturacion,Agente_06,14.0,3.0,False
+1202,2026-11-29,Chat,Consulta,Agente_06,6.0,5.0,False
+1160,2026-11-16,Chat,Consulta,Agente_02,9.0,4.0,False
+1047,2026-09-26,Chat,Consulta,Agente_04,5.0,5.0,False
+1229,2026-11-08,Telefono,Facturacion,Agente_06,27.0,3.0,False
+1117,2026-11-20,Chat,Facturacion,Agente_04,16.0,3.0,False
+1051,2026-09-04,Chat,Consulta,Agente_01,4.0,5.0,False
+1039,2026-10-08,Correo,Soporte tecnico,Agente_03,70.0,1.0,False
+1084,2026-10-31,Correo,Soporte tecnico,Agente_04,56.0,1.0,False
+1234,2026-10-07,Telefono,Soporte tecnico,Agente_05,30.0,2.0,False
+1004,2026-09-07,Chat,Consulta,Agente_02,7.0,3.0,False
+1203,2026-09-04,Correo,Facturacion,Agente_04,42.0,2.0,False
+1001,2026-10-07,Correo,Consulta,Agente_06,26.0,3.0,False
+1155,2026-09-15,Correo,Facturacion,Agente_05,51.0,1.0,False
+1175,2026-11-14,Chat,Facturacion,Agente_05,19.0,4.0,False
+1196,2026-11-15,Correo,Soporte tecnico,Agente_05,50.0,2.0,False
+1147,2026-10-06,Telefono,Consulta,Agente_03,18.0,4.0,False
+1198,2026-11-20,Correo,Facturacion,Agente_05,51.0,1.0,False
+1207,2026-10-19,Correo,Soporte tecnico,Agente_01,54.0,1.0,False
+1188,2026-11-01,Correo,Soporte tecnico,Agente_04,68.0,1.0,False
+1012,2026-11-13,Telefono,Soporte tecnico,Agente_02,31.0,4.0,False
+1025,2026-10-07,Chat,Consulta,Agente_06,11.0,4.0,False
+1029,2026-09-23,Telefono,Soporte tecnico,Agente_03,26.0,3.0,False
+1065,2026-11-11,Correo,Facturacion,Agente_02,58.0,1.0,False
+1150,2026-09-08,Chat,Soporte tecnico,Agente_05,15.0,4.0,False
+1071,2026-11-13,Correo,Soporte tecnico,Agente_01,57.0,1.0,False
+1228,2026-09-18,Chat,Soporte tecnico,Agente_01,22.0,4.0,False
+1042,2026-11-07,Correo,Consulta,Agente_05,25.0,4.0,False
+1067,2026-09-22,Telefono,Soporte tecnico,Agente_04,36.0,2.0,False
+1212,2026-09-23,Correo,Facturacion,Agente_04,40.0,1.0,False
+1233,2026-10-26,Chat,Soporte tecnico,Agente_04,20.0,4.0,False
+1139,2026-09-27,Telefono,Soporte tecnico,Agente_06,36.0,2.0,False
+1123,2026-10-30,Chat,Soporte tecnico,Agente_05,20.0,4.0,False
+1238,2026-11-22,Correo,Soporte tecnico,Agente_06,49.0,1.0,False
+1162,2026-09-27,Chat,Facturacion,Agente_03,18.0,4.0,False
+1107,2026-09-11,Telefono,Facturacion,Agente_05,26.0,3.0,False
+1171,2026-11-20,Telefono,Facturacion,Agente_03,31.0,4.0,False
+1167,2026-11-08,Correo,Facturacion,Agente_06,40.0,2.0,False
+1023,2026-10-03,Chat,Consulta,Agente_05,10.0,4.0,False
+1032,2026-11-01,Telefono,Soporte tecnico,Agente_01,39.0,2.0,False
+1085,2026-11-11,Correo,Facturacion,Agente_05,48.0,2.0,False
+1045,2026-09-02,Chat,Consulta,Agente_01,9.0,4.0,False
+1086,2026-11-07,Telefono,Soporte tecnico,Agente_02,33.0,2.0,False
+1020,2026-09-06,Chat,Consulta,Agente_02,9.0,3.0,False
+1033,2026-09-19,Chat,Soporte tecnico,Agente_04,21.0,3.0,False
+1049,2026-11-27,Telefono,Consulta,Agente_05,11.0,5.0,False
+1066,2026-11-03,Chat,Soporte tecnico,Agente_04,15.0,4.0,False
+1128,2026-10-04,Telefono,Consulta,Agente_06,7.0,,False
+1114,2026-09-16,Telefono,Facturacion,Agente_01,26.0,2.0,False
+1104,2026-09-12,Telefono,Facturacion,Agente_06,23.0,3.0,False
+1016,2026-10-03,Telefono,Facturacion,Agente_06,28.0,3.0,False
+1118,2026-11-14,Telefono,Consulta,Agente_04,10.0,4.0,False
+1031,2026-10-20,Telefono,Soporte tecnico,Agente_03,33.0,3.0,False
+1191,2026-11-05,Chat,Facturacion,Agente_04,14.0,4.0,False
+1027,2026-09-24,Correo,Facturacion,Agente_05,45.0,2.0,False
+1153,2026-10-14,Chat,Consulta,Agente_06,8.0,5.0,False
+1093,2026-09-03,Correo,Soporte tecnico,Agente_01,68.0,1.0,False
+1056,2026-10-27,Correo,Facturacion,Agente_05,58.0,1.0,False
+1106,2026-11-24,Correo,Soporte tecnico,Agente_03,49.0,2.0,False
+1177,2026-10-01,Telefono,Consulta,Agente_04,20.0,3.0,False
+1168,2026-11-13,Correo,Facturacion,Agente_03,53.0,1.0,False
+1197,2026-09-05,Chat,Facturacion,Agente_06,17.0,3.0,False
+1044,2026-10-15,Chat,Consulta,Agente_04,8.0,5.0,False
+1130,2026-11-26,Correo,Soporte tecnico,Agente_01,64.0,,False
+1019,2026-11-05,Telefono,Soporte tecnico,Agente_02,35.0,2.0,False
+1195,2026-10-12,Chat,Consulta,Agente_05,9.0,5.0,False
+1090,2026-11-08,Correo,Facturacion,Agente_05,39.0,2.0,False
+1018,2026-09-28,Chat,Facturacion,Agente_04,18.0,4.0,False
+1077,2026-09-13,Chat,Soporte tecnico,Agente_02,19.0,3.0,False
+1211,2026-11-12,Telefono,Facturacion,Agente_04,29.0,3.0,False
+1159,2026-09-23,Telefono,Soporte tecnico,Agente_06,33.0,2.0,False
+1010,2026-10-09,Telefono,Consulta,Agente_01,18.0,4.0,False
+1110,2026-11-25,Telefono,Consulta,Agente_01,4.0,5.0,False
+1040,2026-10-26,Chat,Facturacion,Agente_02,13.0,4.0,False
+1037,2026-09-15,Correo,Facturacion,Agente_02,48.0,2.0,False
+1192,2026-11-22,Correo,Consulta,Agente_03,20.0,3.0,False
+1221,2026-09-19,Telefono,Soporte tecnico,Agente_03,37.0,3.0,False
+1190,2026-10-09,Correo,Facturacion,Agente_05,30.0,3.0,False
+1113,2026-09-21,Correo,Consulta,Agente_02,17.0,3.0,False
+1007,2026-09-21,Telefono,Soporte tecnico,Agente_05,32.0,3.0,False
+1111,2026-11-22,Telefono,Facturacion,Agente_06,28.0,4.0,False
+1165,2026-11-28,Chat,Facturacion,Agente_01,16.0,4.0,False
+1214,2026-11-18,Telefono,Soporte tecnico,Agente_03,30.0,3.0,False
+1186,2026-09-08,Telefono,Soporte tecnico,Agente_02,27.0,3.0,False
+1173,2026-10-21,Telefono,Soporte tecnico,Agente_03,32.0,3.0,False
+1157,2026-10-27,Chat,Consulta,Agente_02,8.0,5.0,False
+1187,2026-09-11,Correo,Soporte tecnico,Agente_06,58.0,1.0,False
+1178,2026-09-30,Telefono,Consulta,Agente_03,18.0,4.0,False
+1131,2026-10-22,Correo,Facturacion,Agente_02,37.0,3.0,False
+1058,2026-09-19,Telefono,Soporte tecnico,Agente_02,27.0,3.0,False
+1014,2026-11-15,Correo,Facturacion,Agente_01,49.0,1.0,False
+1209,2026-10-06,Correo,Facturacion,Agente_03,53.0,1.0,False
+1154,2026-09-12,Telefono,Soporte tecnico,Agente_04,34.0,4.0,False
+1163,2026-10-05,Chat,Consulta,Agente_01,7.0,5.0,False
+1205,2026-09-03,Chat,Soporte tecnico,Agente_04,15.0,4.0,False
+1052,2026-11-15,Telefono,Consulta,Agente_06,12.0,4.0,False
+1063,2026-09-08,Chat,Facturacion,Agente_04,17.0,4.0,False
+1208,2026-11-24,Chat,Consulta,Agente_05,8.0,,False
+1068,2026-11-08,Chat,Soporte tecnico,Agente_04,21.0,3.0,False
+1122,2026-10-24,Telefono,Consulta,Agente_05,15.0,4.0,False
+1217,2026-09-25,Correo,Soporte tecnico,Agente_04,55.0,1.0,False
+1011,2026-11-21,Chat,Facturacion,Agente_03,15.0,4.0,False
+1194,2026-09-29,Telefono,Soporte tecnico,Agente_04,34.0,2.0,False
+1132,2026-11-26,Chat,Soporte tecnico,Agente_01,16.0,5.0,False
+1227,2026-11-22,Correo,Facturacion,Agente_03,55.0,1.0,False
+1193,2026-11-24,Chat,Facturacion,Agente_06,16.0,3.0,False
+1073,2026-11-13,Chat,Soporte tecnico,Agente_04,19.0,4.0,False
+1183,2026-11-07,Correo,Consulta,Agente_01,26.0,3.0,False
+1059,2026-09-07,Telefono,Consulta,Agente_02,13.0,4.0,False
+1125,2026-09-10,Telefono,Soporte tecnico,Agente_04,33.0,2.0,False
+1102,2026-09-18,Telefono,Consulta,Agente_01,13.0,5.0,False
+1062,2026-10-05,Telefono,Soporte tecnico,Agente_05,27.0,3.0,False
+1034,2026-11-15,Correo,Facturacion,Agente_01,41.0,2.0,False
+1215,2026-10-20,Correo,Facturacion,Agente_01,38.0,3.0,False
+1105,2026-10-16,Telefono,Consulta,Agente_02,14.0,4.0,False
+1002,2026-10-06,Telefono,Consulta,Agente_06,16.0,5.0,False
+1137,2026-09-30,Telefono,Consulta,Agente_02,11.0,5.0,False
+1124,2026-09-05,Telefono,Soporte tecnico,Agente_04,32.0,3.0,False
+1222,2026-10-03,Correo,Soporte tecnico,Agente_05,56.0,1.0,False
+1220,2026-09-09,Correo,Facturacion,Agente_01,53.0,2.0,False
+1083,2026-10-17,Chat,Soporte tecnico,Agente_04,19.0,3.0,False
+1219,2026-11-17,Chat,Facturacion,Agente_01,21.0,4.0,False
+1100,2026-11-12,Telefono,Soporte tecnico,Agente_05,29.0,3.0,False
+1240,2026-11-07,Correo,Consulta,Agente_04,23.0,2.0,False
+1079,2026-11-29,Chat,Soporte tecnico,Agente_04,426.0,4.0,True
+1091,2026-11-27,Correo,Soporte tecnico,Agente_03,53.0,,False
+1235,2026-10-14,Telefono,Consulta,Agente_03,14.0,2.0,False
+1097,2026-09-22,Chat,Soporte tecnico,Agente_05,25.0,3.0,False
+1115,2026-11-21,Chat,Facturacion,Agente_05,14.0,4.0,False
+1041,2026-09-05,Telefono,Facturacion,Agente_05,25.0,3.0,False
+1141,2026-11-20,Telefono,Consulta,Agente_06,11.0,4.0,False
+1230,2026-11-24,Telefono,Facturacion,Agente_01,22.0,3.0,False
+1005,2026-09-19,Telefono,Soporte tecnico,Agente_05,40.0,3.0,False
+1112,2026-10-03,Correo,Consulta,Agente_01,40.0,3.0,False
+1225,2026-09-15,Correo,Facturacion,Agente_03,56.0,1.0,False
+1074,2026-09-28,Telefono,Facturacion,Agente_03,22.0,3.0,False
+1129,2026-11-07,Telefono,Consulta,Agente_03,20.0,4.0,False
+1224,2026-10-08,Telefono,Soporte tecnico,Agente_01,34.0,2.0,False
+1006,2026-09-07,Telefono,Consulta,Agente_03,15.0,4.0,False
+1108,2026-09-23,Telefono,Consulta,Agente_01,11.0,5.0,False
+1075,2026-11-04,Telefono,Soporte tecnico,Agente_06,27.0,3.0,False
+1120,2026-11-27,Correo,Facturacion,Agente_01,36.0,2.0,False
+1092,2026-10-17,Correo,Facturacion,Agente_01,49.0,2.0,False
+1143,2026-11-23,Telefono,Consulta,Agente_03,15.0,4.0,False
+1015,2026-09-29,Correo,Soporte tecnico,Agente_04,51.0,1.0,False
+1199,2026-09-10,Correo,Consulta,Agente_02,27.0,4.0,False
+1082,2026-10-29,Chat,Facturacion,Agente_05,21.0,4.0,False
+1053,2026-10-31,Correo,Soporte tecnico,Agente_05,64.0,1.0,False
+1204,2026-09-04,Telefono,Soporte tecnico,Agente_03,24.0,3.0,False
+1101,2026-11-09,Chat,Facturacion,Agente_06,17.0,3.0,False
+1136,2026-10-15,Correo,Consulta,Agente_02,26.0,4.0,False
+1043,2026-10-01,Chat,Soporte tecnico,Agente_04,17.0,3.0,False
+1174,2026-10-31,Telefono,Consulta,Agente_03,14.0,,False
+1030,2026-11-01,Chat,Soporte tecnico,Agente_03,24.0,4.0,False
+1061,2026-11-15,Correo,Soporte tecnico,Agente_03,57.0,1.0,False
+1072,2026-09-01,Chat,Facturacion,Agente_06,13.0,,False
+1028,2026-09-26,Telefono,Facturacion,Agente_03,32.0,3.0,False
+1003,2026-09-08,Correo,Facturacion,Agente_06,34.0,2.0,False
+1017,2026-10-02,Chat,Facturacion,Agente_01,16.0,4.0,False
+1055,2026-10-14,Correo,Facturacion,Agente_06,55.0,1.0,False
+1026,2026-11-13,Chat,Facturacion,Agente_01,13.0,4.0,False
